@@ -30,8 +30,39 @@ Gmail drafts, Supermetrics (TikTok and Instagram numbers), the browser and Playw
 (screenshots and screen recordings), the shared promo maker (`STK-Close/promo-maker`). No new paid services.
 
 **Update 2026-11-27 (evening):** TikTok and Threads are dropped for now; the launch uses Instagram, YouTube and Reddit.
-Reddit posts go from Ligia's own account in her voice as the maker. All three scheduled tasks exist, paused until Ligia adds
+Reddit posts go from one owner's own account in the maker's voice (corrected Dec 22: the account is Jade's, not Ligia's). All three scheduled tasks exist, paused until Ligia adds
 their connectors.
+
+**Update 2026-12-22 (Jade): where things stand now.** This section overrides anything older below.
+- **Platforms:** Vault Deck Forge posts on Instagram, YouTube and Reddit. **HyMeta posts on Instagram only**: its
+  YouTube Shorts plan is dropped, and any HyMeta row for another platform is held, not posted. TikTok, Threads and
+  Discord are not used.
+- **Reddit account:** the connected Reddit account is Jade's (earlier notes that called it Ligia's were wrong).
+  Reddit posts stay rare, in the maker's own voice, and follow each subreddit's rules.
+- **Vault Deck Forge after its follow-through:** light posts, about two a week, until Jan 8, 2027.
+- **Every post goes through the frame-by-frame check, including posts made by hand:** the automatic media check
+  for that exact file, plus a reviewer who opens the contact sheet and describes it (Task 18b).
+- **Both scheduled tasks are switched on** with Google Sheets, Composio and Google Calendar attached. Their
+  prompts carry every product rule themselves; the sessions have no repositories and commit nothing. What they do
+  today is in Task 8 below.
+- **Writing guide for every new post** (Jade, Dec 22, adapted from the vetted marketing skills pack; each
+  product's own rules always win):
+  - Hook first: the first line and the first frame say the specific thing the player gets, using a real fact the
+    product shows, never an invented number.
+  - Make posts worth saving and sharing: a useful tip, a how-to or a clear "here is what it does" over pure
+    promotion. Short words on images.
+  - Mix it up: over a product's week, at most about 1 post in 5 is plainly promotional. Prefer a reel when a
+    passing video exists, then a picture.
+  - Sound like a person, not a bot: no "it's not X, it's Y", no stacked "no X, no Y, no Z" lists, no colon reveals,
+    no stock phrases or engagement bait, no emoji bullets, no one-sentence-per-line captions. At most one list of
+    three per post. End on the point or on a real question.
+  - Reddit posts are useful to someone who never clicks the link, and follow the subreddit's rules.
+  - Same posting slots every week (12:30 or 17:30 ET).
+  - Launch shape: buildup teasers, one clear launch-day post, then follow-through posts that show real first uses
+    or answer real questions.
+  - Learn from last week: the planner notes which post did best by saves plus shares (views for YouTube) and leans
+    the next week toward that format, using only numbers the platforms report. No tracking is added.
+  - The reviewer holds any new caption that breaks "sound like a person" or "real facts only".
 
 ## Rules this plan keeps
 
@@ -163,7 +194,7 @@ batches are written.
 - [ ] Confirm Composio can hold more than one account per platform (Lumina's Instagram plus a product's), and
       how a tool call picks the right one.
 - [ ] Write the result into each product sheet's notes and here as a short table (no account names).
-- [ ] Reddit: confirm Composio can submit a post to a subreddit from Ligia's account, and that the account
+- [ ] Reddit: confirm Composio can submit a post to a subreddit from the owner's account (Jade's, corrected Dec 22), and that the account
       meets each subreddit's age and activity rules.
 - [ ] Discord: automatic posting from a personal account breaks Discord's own terms. It is allowed only through
       a webhook or bot a server's staff add, or a channel the server sets up for that. Where a server offers no
@@ -249,27 +280,41 @@ Each prompt is a complete standalone instruction and handles each product **sepa
 it opens only that product's sheet and repository, never copies text from one product to another, and
 commits only to that product's repository.
 
-- [ ] **Weekly planner** prompt: for each product, read its rules (CLAUDE.md and promo rules), write the next
-      week's posts from the ads its promo setup makes and its clips (phase by date: buildup, launch,
-      follow-through), check every link opens, have a separate reviewer agent check each post against that
-      product's rules, then mark it passed (status ready) or held (with the reason). Check errands, pull last week's numbers into `results`
-      (Supermetrics for TikTok and Instagram where connected, YouTube from Composio, Ko-fi and anything else by
-      hand from Ligia's notes, never invented), then send **one** push, a report: "Last week: 6 posts out, 1 held ·
-      340 views, 12 sign-ups · this week: 5 posts scheduled, 2 errands due", with a link to each product's sheet and nothing
-      confidential in it. Last, update the master view in this repository (Task 18): dates and errand status
-      only. This is the one place the planner writes outside a product's repository. Then bring Ligia's Google
-      Calendar in line with the sheets (Task 20).
-- [ ] **Poster** prompt: the Lumina Instagram posting steps, per product: find rows whose check is passed,
-      status ready, no posted_url, due now or earlier today; confirm the connected account's username matches
-      the product's expected one; for Reddit and Discord, re-read the community's current rules and skip (status
-      held, with the reason) if they no longer allow it or the post would break its frequency limit; post; write posted_url and status; log in `change_log`. Media from a private
-      repository is re-hosted through Composio's upload first. Push Ligia only if something fails. Never edit or
-      delete a published post.
+- [x] **Weekly planner** (current prompt, last changed Dec 22), Mondays, for each product separately:
+      1. Fills last week's `results` from the platforms' own numbers (never invented; "not available" with the
+         reason when a platform gives none) and notes the best post by saves plus shares and its format.
+      2. Makes sure each product has passed, ready posts for the next 7 days that fit its phase, written to the
+         writing guide above, using only media with a passing media check.
+      3. Media check for every row with media in the next 14 days: the downloaded file's fingerprint must match
+         a passing item in the product's published media check report; a changed file needs a new visual review.
+      4. A separate reviewer agent checks every new or changed row against the product's rules and the writing
+         guide, opens every link, and for media opens the contact sheet and describes it frame by frame.
+         A review that does not describe the picture is a fail.
+      5. Keeps each sheet's `preview` tab to the posts of the next 14 days.
+      6. Reads every `errands` tab and notes what is due or overdue.
+      7. Moves calendar events whose dates no longer match the sheets (never duplicates).
+      8. Sends one push: last week's numbers, "N posts checked frame by frame, M held", this week's posts and
+         errands, and a preview link. Nothing waits for Ligia; nothing confidential.
+      It never posts, never changes a product's code or site, and commits nothing.
+      HyMeta (from Dec 14 in the planner): Instagram only, buildup from Dec 23. Teasers say "coming in January",
+      never the exact date, until the Jan 6 gate passes, and show only what a signed-out visitor sees on the public
+      front page today, never an upcoming playpack. No HyMeta post is written until its published media check
+      report exists. Hustle & Flow: the planner only reads its sheet and reports "on track" or "behind".
+- [x] **Poster** (current prompt, last changed Dec 22, when HyMeta was added), four times a day, for each product
+      separately: posts only due rows (check passed, status ready, no posted link, due now or earlier today).
+      **Media gate, no exceptions:** a text post needs "no media" in both check columns; a post with media needs
+      both checks passed, and the file it downloads must match a passing item in the published media check report,
+      fingerprint included. Anything missing or changed is held with the reason. Before each post it confirms the
+      connected account is the product's own (passing the account on every call); Reddit rules are re-read right
+      before posting and the post is held if they forbid it. It writes back the post link, logs every change in
+      `change_log`, never edits or deletes a published post, and pushes only when something is held or failed.
+      HyMeta extra gate: Instagram only; the caption must carry "An unofficial fan site" and no exact launch date.
+      Hustle & Flow is not in the poster yet.
 - [ ] **Deadline nudges** prompt: push only when an errand is due tomorrow or overdue. It reads only the
       sheets' `errands` tabs. When a date moves, it updates the calendar event too (Task 20). HyMeta: from Jan 4, check whether CurseForge has answered (ask Ligia in the push) and on
       Jan 6 propose a new date if not. Hustle & Flow: from Jan 2, check the IRS newsroom for the 2027 filing
       start date and, once announced, propose moving the launch to match.
-- [ ] Create the three tasks (poster and nudges created Nov 27, paused: tasks made from a session cannot carry connectors on this account; waiting on Ligia to add them in claude.ai or choose a long-lived session), read each back with `get_trigger`, and fire the planner once by hand
+- [x] Planner and poster switched on with Sheets, Composio and Calendar attached (checked Dec 22). History: poster and nudges were created Nov 27 and paused until connectors were added (tasks made from a session could not carry them on this account); read each back with `get_trigger`, and fire the planner once by hand
 - [x] Nov 27 test run of the planner: Sheets, Calendar, Composio and the push all worked. Scheduled sessions have no
       repositories, so its prompt now carries each product's rules itself and no longer edits this repository.
       (`fire_trigger`) to prove it works on the Vault Deck Forge sheet. Its first real posts are Dec 4.
@@ -306,7 +351,7 @@ Repository `STK-Close/hymeta` (public: nothing private goes in it). Its rules (`
 
 ### Task 11: HyMeta errands (sent Fri Dec 4, all done by Wed Jan 6)
 
-- [ ] Add HyMeta (its sheet from Task 3) to the three scheduled tasks with `update_trigger`.
+- [x] HyMeta added to the weekly planner and, on Dec 22, to the poster (the deadline nudges task was not checked in this update).
 - [ ] Errands with plain steps, from `docs/launch-checklist.md`:
   - Send the CurseForge email (Dec 5, from Task 3), follow up Dec 21.
   - Lawyer review: privacy policy, terms, community rules and the 13-and-up rule (book by Dec 11, done Jan 6).
@@ -318,7 +363,8 @@ Repository `STK-Close/hymeta` (public: nothing private goes in it). Its rules (`
   - Email service (free Brevo account), the sending address, and the postal address the law needs on newsletters.
   - Confirm the rights to the eight original pictures (Perplexity's terms) and Hypixel's fan site rules,
     including the "Hy" in the name.
-  - Make the accounts (TikTok, YouTube, Reddit, Discord) and connect TikTok and YouTube through Composio.
+  - Make the accounts and connect them through Composio. Dec 22 (Jade): Instagram only; the YouTube Shorts plan is
+    dropped, and TikTok, Reddit and Discord are not used for HyMeta.
   - Launch morning: Ligia opens the site herself (the `SITE_OPEN` setting in Vercel, with steps). Claude never
     sets it.
   - Decide whether search engines may list the site once it opens (buttons).
@@ -332,10 +378,10 @@ Repository `STK-Close/hymeta` (public: nothing private goes in it). Its rules (`
 - [ ] Clips on the test site with the password screen left out, from sample mode, cropped above the list of
       mods: the front door, a playpack page, Hex, membership. No mod names, logos or numbers. "An unofficial fan
       site" on every clip and advert.
-- [ ] Posts from the existing advert kit (about 90 adverts) and the clips. Buildup Dec 23 to Jan 12 (the app,
+- [ ] Posts from the existing advert kit (about 90 adverts) and the clips, each with a passing media check and a frame-by-frame review. Buildup Dec 23 to Jan 12 (the app,
       Hex, what membership gets you; never an upcoming playpack). Until the Jan 6 gate passes, posts say
       "coming in January", never the exact date. Jan 7 to Jan 12 posts name Jan 13 only once the gate is passed. Launch day Jan 13 (Hytale's
-      early access birthday) on TikTok, YouTube Shorts, and Reddit and Discord where each community's rules allow it (rules re-read before each post, as in Task 9). Follow-through to
+      early access birthday) on Instagram only (Jade, Dec 22; the older plan for TikTok, YouTube Shorts, Reddit and Discord is dropped). Follow-through to
       Jan 27, including each week's playpack advert in its own week only.
 - [ ] `npm test` (includes the advert check that blocks mod names). Reviewer agent checks for child safety
       and the fan site rules.
